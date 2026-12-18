@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kissa-road-motion"
+version = "0.1.0"
+description = "Dependency-free perspective-aware 2D walking paths and planted-foot animation targets"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+readme = "README.md"
+keywords = ["animation", "2d", "inverse-kinematics", "walk-cycle", "path-following"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Multimedia :: Graphics"]
+
+[tool.setuptools]
+py-modules = ["roadstep"]
